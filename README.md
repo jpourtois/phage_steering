@@ -9,6 +9,8 @@ Analysis and figures for "Phage-enabled competitive release steers pathogenic ba
 ## Matlab
 MATLAB_R2025b (The MathWorks, Inc. (2025). MATLAB version: 25.2.0.3055257 (R2025b) Update 2. Natick, Massachusetts.)
 
+Parallel Computing Toolbox
+
 # Scripts
 ## Analysis
 analysis.m - generates results for FIG 3, FIGS2, FIGS3, FIGS5 and store in subfolder.
