@@ -13,7 +13,7 @@ Parallel Computing Toolbox
 
 # Scripts
 ## Analysis
-analysis.m - generates results for FIG 3, FIGS2, FIGS3, FIGS5 and store in subfolder.
+analysis.m - generates results for FIG 3, FIG4D, FIGS2, FIGS3, FIGS5 and stores them in subfolder.
 
 ## Figures
 FIG2_dynamics.m\ 
