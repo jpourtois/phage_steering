@@ -112,7 +112,7 @@ legend box off
 text(panel_hor, 1.05, '(C)', 'Units', 'normalized');
 text(0.95, 0.9, '\phi_V = 6\times10^{-9} g h^{-1}', 'Units', 'normalized', 'HorizontalAlignment', 'right');
 %%
-exportgraphics(gcf, '../figures/FIGS1_full_res.pdf', ...
+exportgraphics(gcf, 'figures/FIGS1_full_res.pdf', ...
     'Width', 7, ...            % Target width
     'Height', 2, ...           % Target height
     'Units', 'inches', ...     % Units: 'inches', 'centimeters', or 'pixels'

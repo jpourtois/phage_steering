@@ -23,7 +23,7 @@ gamma = 0.7;
 
 params = FUN_default_params(lambda, gamma);
 
-params.T = 10^(-3); % Analytical outcome threshold
+params.T = 10^(3); % Analytical outcome threshold
 
 phi_ratio_range_analytical = 10.^(-6:0.001:-0.2); %-0.52
 params.phi_ratio = phi_ratio_range_analytical;
@@ -65,7 +65,7 @@ end
 
 colororder(ax(1),colors_grey);
 xlabel('Adsorption rate ratio \phi_A / \phi_V', 'FontSize',fntsz);
-ylabel('Adsorption rate to B_v \phi_V','FontSize',fntsz);
+ylabel('Adsorption rate to B_v \phi_V (g h^{-1})','FontSize',fntsz);
 legend('\lambda = ' + string(lambda_range), 'Location','southwest','FontSize',fntsz)
 legend box off
 
@@ -74,7 +74,7 @@ params = params_fig; % Reset params
 
 ax(2) = subplot(1,2,2);
 xlabel('Adsorption rate ratio \phi_A / \phi_V','FontSize',fntsz)
-ylabel('Adsorption rate to B_V \phi_V','FontSize',fntsz)
+ylabel('Adsorption rate to B_V \phi_V (g h^{-1})','FontSize',fntsz)
 text(-0.25, 1.05, '(B)', 'Units', 'normalized','FontSize',fntsz);
 ylim([10^(-12) 10^(-6)])
 hold on

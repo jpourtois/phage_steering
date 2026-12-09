@@ -134,7 +134,7 @@ hold off
 
 %% 
 
-load('../results/mat_hI_03R_07K_200000.mat')
+load('results/mat_hI_03R_07K_200000.mat')
 phiV_range = 10.^(-11.4:0.1:-7); 
 phi_ratio_range = 10.^(-6:0.1:-0.2) ;
 

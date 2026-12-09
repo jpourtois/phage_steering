@@ -28,7 +28,7 @@ phi_ratio_range = 10.^(-6:0.25:-0.2);
 fig = figure('Units','inches', 'Position', [5, 5, 7, 3]);
 
 % Panel A
-load('../results/mat_hI_03R_07K_720.mat');
+load('results/mat_hI_03R_07K_720.mat');
 
 ax(1) = subplot(1,2,1);
 imagesc(log10(phi_ratio_range), log10(phiV_range), squeeze(mat_outcomes(:,:,5)));
@@ -63,7 +63,7 @@ xticks(log10(phi_ratio_range));
 xticklabels(sparse_xlabs);
 
 % Panel B
-load('../results/mat_hI_03R_07K_7200.mat');
+load('results/mat_hI_03R_07K_7200.mat');
 
 ax(2) = subplot(1,2,2);
 imagesc(log10(phi_ratio_range), log10(phiV_range), squeeze(mat_outcomes(:,:,5)));
@@ -98,7 +98,7 @@ xticks(log10(phi_ratio_range));
 xticklabels(sparse_xlabs);
 %%
 
-exportgraphics(gcf, '../figures/FIGS2_runtimes.jpeg', ...
+exportgraphics(gcf, 'figures/FIGS2_runtimes.jpeg', ...
     'Width', 7, ...            % Target width
     'Height', 3, ...           % Target height
     'Units', 'inches', ...     % Units: 'inches', 'centimeters', or 'pixels'

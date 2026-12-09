@@ -30,7 +30,7 @@ phi_ratio_range = 10.^(-6:0.25:-0.2) ;%0.05:0.025:0.5;
 phiV_range = 10.^(-10.4:0.1:-7); 
 phi_ratio_range = 10.^(-6:0.1:-0.2);
 
-load('../results/mat_hI_03R_07K_200000_crop.mat')
+load('results/mat_hI_03R_07K_200000_crop.mat')
 
 fig = figure('Position', [500, 500, 900, 600]);
 
@@ -199,7 +199,7 @@ xticks(log10(phi_ratio_range));
 xticklabels(sparse_xlabs);
 %xtickformat('%.2e');
 
-exportgraphics(gcf, '../figures/FIGS3_variable_densities.png', ...
+exportgraphics(gcf, 'figures/FIGS3_variable_densities.png', ...
     'Width', 7, ...            % Target width
     'Height', 7/3*2, ...           % Target height
     'Units', 'inches', ...     % Units: 'inches', 'centimeters', or 'pixels'

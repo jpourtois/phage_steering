@@ -96,7 +96,7 @@ gamma = 0.7;
 params = FUN_default_params(lambda, gamma);
 
 params.T = 10^(3); % Extinction threshold for analytical
-params.kappaV = 0.7*10^(-7); % Low immune clearance rate
+params.kappaV = 7*10^(-8); % Low immune clearance rate
 params.kappaA = params.kappaV*params.gamma;
 
 phiV_range = 10.^(-11.4:0.1:-7); 

@@ -29,13 +29,12 @@ params = FUN_default_params(lambda, gamma);
 
 params.T = 10^3; % Outcome threshold for analytical
 
-load('../results/mat_hI_03R_07K_200000_nI.mat')
+load('results/mat_hI_03R_07K_200000_nI.mat')
 
 phiV_range = 10.^(-10.4:0.1:-7); 
 phi_ratio_range = 10.^(-6:0.1:-0.2) ;
 
 % Calculate minimum phi_V 
-params.T = 10^(-3);
 phi_ratio_range_analytical = 10.^(-6:0.001:-0.2);
 params.phi_ratio = phi_ratio_range_analytical;
 params.phi_ratio = params.phi_ratio(params.phi_ratio < lambda);
