@@ -138,7 +138,7 @@ params.maxT = 200000;
 
 tic;
 
-mat_outcomes = FUN_simulate_phi_nE(params,phiV_range, phi_ratio_range);
+mat_outcomes = FUN_simulate_phi_nE_parallel(params,phiV_range, phi_ratio_range);
 runtime = toc;
 
 save('results/mat_hI_03R_07K_200000_nI.mat', 'mat_outcomes')
