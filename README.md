@@ -16,7 +16,7 @@ Parallel Computing Toolbox
 analysis.m - generates results for FIG 3, FIG4D, FIGS2, FIGS3, FIGS5 and stores them in subfolder.
 
 ## Figures
-FIG2_dynamics.m\ 
+FIG2_dynamics.m\
 FIG3_outcomes.m\
 FIG4_heterogeneity.m 
 
