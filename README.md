@@ -2,7 +2,7 @@
 
 Date: 2026-12-07
 
-Analysis and figures for "Phage-enabled competitive release steers pathogenic bacteria to reduced virulence" by Julie Pourtois, Jacopo Marchi and Joshua Weitz. Code in Matlab. 
+Analysis and figures for "Phage-enabled steering of bacterial pathogens to reduced virulence" by Julie Pourtois, Jacopo Marchi and Joshua Weitz. Code in Matlab. 
 
 # Versions and package dependencies 
 
@@ -16,7 +16,7 @@ Parallel Computing Toolbox
 analysis.m - generates results for FIG 3, FIG4D, FIGS2, FIGS3, FIGS5 and stores them in subfolder.
 
 ## Figures
-FIG2_dynamics.m\ 
+FIG2_dynamics.m\
 FIG3_outcomes.m\
 FIG4_heterogeneity.m 
 
